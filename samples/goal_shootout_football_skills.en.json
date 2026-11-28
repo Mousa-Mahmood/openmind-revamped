@@ -1,0 +1,324 @@
+{
+  "specVersion": 1,
+  "meta": {
+    "gameType": "goal_shootout",
+    "theme": "football",
+    "subject": "Physical Education",
+    "topic": "Football Skills and Rules",
+    "language": "en",
+    "grade": 4,
+    "difficulty": "normal",
+    "sessionLength": 3,
+    "numerals": "western"
+  },
+  "student": {
+    "name": "Player",
+    "gender": null,
+    "color": "#58CC02"
+  },
+  "narrative": {
+    "intro": "Welcome to the Football Skills Cup! Read each challenge, choose the best answer, and shoot the ball past the keeper to score.",
+    "outro": "Full time! You completed the Football Skills Cup. Keep practising, playing fairly, and learning something new every match.",
+    "perLevel": [
+      "First half: master the basic skills every footballer uses.",
+      "Second half: show what you know about teamwork and the rules."
+    ]
+  },
+  "levels": [
+    {
+      "index": 0,
+      "isIntro": true,
+      "title": "Kick-Off Warm-Up",
+      "teaching": [],
+      "items": []
+    },
+    {
+      "index": 1,
+      "isIntro": false,
+      "title": "First Half — Football Skills",
+      "teaching": [
+        {
+          "id": "l1_t1",
+          "text": "Footballers use different skills to control the ball: passing sends it to a teammate, dribbling moves it while keeping it close, and shooting aims at the goal.",
+          "emphasis": [
+            "passing",
+            "dribbling",
+            "shooting"
+          ]
+        },
+        {
+          "id": "l1_t2",
+          "text": "Good control means using a suitable part of your foot and keeping the ball close enough to make your next move.",
+          "emphasis": [
+            "control",
+            "keeping the ball close"
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "mcq",
+          "id": "l1_i1",
+          "prompt": "Which skill means moving with the ball while keeping it close to your feet?",
+          "options": [
+            "Dribbling",
+            "Heading",
+            "Throwing",
+            "Goalkeeping"
+          ],
+          "correctIndex": 0,
+          "explanation": "Dribbling means travelling with the ball while keeping it under control.",
+          "hints": [
+            "Think about a player running with the ball.",
+            "It is the skill used to move past an opponent with the ball."
+          ],
+          "concepts": [
+            "football skills",
+            "dribbling"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "mcq",
+          "id": "l1_i2",
+          "prompt": "What is the main purpose of a pass?",
+          "options": [
+            "Send the ball to a teammate",
+            "Stop the match",
+            "Move the goal",
+            "Pick up the ball"
+          ],
+          "correctIndex": 0,
+          "explanation": "A pass sends the ball to a teammate so the team can keep possession and build an attack.",
+          "hints": [
+            "Football is a team game.",
+            "A pass connects one player with another."
+          ],
+          "concepts": [
+            "football skills",
+            "passing"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "mcq",
+          "id": "l1_i3",
+          "prompt": "Which part of the foot is often used for an accurate short pass?",
+          "options": [
+            "Inside of the foot",
+            "Heel only",
+            "Top of the knee",
+            "Toe only"
+          ],
+          "correctIndex": 0,
+          "explanation": "The inside of the foot gives players a broad, controlled surface for many short passes.",
+          "hints": [
+            "Choose the broad, flat side of the foot.",
+            "It faces inward toward your other foot."
+          ],
+          "concepts": [
+            "football skills",
+            "passing technique"
+          ],
+          "difficulty": 2
+        },
+        {
+          "kind": "mcq",
+          "id": "l1_i4",
+          "prompt": "When shooting at goal, where should a player generally aim to score?",
+          "options": [
+            "Inside the goal",
+            "Over the stadium",
+            "At the corner flag",
+            "Outside the touchline"
+          ],
+          "correctIndex": 0,
+          "explanation": "A shot is an attempt to send the ball into the opponent's goal.",
+          "hints": [
+            "A goal is the target that earns a point.",
+            "The ball must cross the goal line between the posts and under the crossbar."
+          ],
+          "concepts": [
+            "football skills",
+            "shooting"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "mcq",
+          "id": "l1_i5",
+          "prompt": "Why should a player look up while dribbling?",
+          "options": [
+            "To see teammates and space",
+            "To avoid seeing the ball forever",
+            "To watch the crowd",
+            "To find the referee only"
+          ],
+          "correctIndex": 0,
+          "explanation": "Looking up helps a player notice teammates, opponents, and open space while keeping control of the ball.",
+          "hints": [
+            "Good players need to know what is happening around them.",
+            "Look for passing options and space to move into."
+          ],
+          "concepts": [
+            "football skills",
+            "awareness"
+          ],
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "isIntro": false,
+      "title": "Second Half — Teamwork and Fair Play",
+      "teaching": [
+        {
+          "id": "l2_t1",
+          "text": "Football is a team sport. Players create better chances when they communicate, share the ball, and support teammates.",
+          "emphasis": [
+            "team sport",
+            "communicate",
+            "support teammates"
+          ]
+        },
+        {
+          "id": "l2_t2",
+          "text": "Players should respect the rules, opponents, teammates, and referee. Fair play makes the game safer and more enjoyable.",
+          "emphasis": [
+            "respect",
+            "rules",
+            "Fair play"
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "mcq",
+          "id": "l2_i1",
+          "prompt": "How many players from one team are normally on the field in an 11-a-side football match?",
+          "options": [
+            "11",
+            "7",
+            "9",
+            "5"
+          ],
+          "correctIndex": 0,
+          "explanation": "In the standard 11-a-side format, each team has 11 players on the field, including the goalkeeper.",
+          "hints": [
+            "The name of the format gives you a clue.",
+            "Count the goalkeeper as one of the team's players."
+          ],
+          "concepts": [
+            "football rules",
+            "team structure"
+          ],
+          "difficulty": 2
+        },
+        {
+          "kind": "mcq",
+          "id": "l2_i2",
+          "prompt": "Who is allowed to use their hands inside their own penalty area, subject to the rules?",
+          "options": [
+            "The goalkeeper",
+            "Every defender",
+            "The team captain",
+            "Any forward"
+          ],
+          "correctIndex": 0,
+          "explanation": "The goalkeeper may handle the ball inside their own penalty area, subject to the Laws of the Game.",
+          "hints": [
+            "Think of the player who protects the goal.",
+            "This special permission belongs to one position, not the whole team."
+          ],
+          "concepts": [
+            "football rules",
+            "goalkeeper"
+          ],
+          "difficulty": 2
+        },
+        {
+          "kind": "mcq",
+          "id": "l2_i3",
+          "prompt": "What should a player do when a teammate is in a better position to attack?",
+          "options": [
+            "Consider passing the ball",
+            "Hide the ball",
+            "Leave the field",
+            "Argue with the teammate"
+          ],
+          "correctIndex": 0,
+          "explanation": "Passing to a well-positioned teammate can create a stronger scoring opportunity.",
+          "hints": [
+            "Football rewards teamwork.",
+            "Choose the action that helps the team keep and use possession."
+          ],
+          "concepts": [
+            "teamwork",
+            "decision making"
+          ],
+          "difficulty": 2
+        },
+        {
+          "kind": "mcq",
+          "id": "l2_i4",
+          "prompt": "What does a referee do during a football match?",
+          "options": [
+            "Enforces the rules",
+            "Chooses the winning team",
+            "Joins one team's attack",
+            "Moves the goalposts"
+          ],
+          "correctIndex": 0,
+          "explanation": "The referee applies the Laws of the Game and manages the match fairly.",
+          "hints": [
+            "The match needs an official to make decisions.",
+            "This person watches for fouls and restarts play."
+          ],
+          "concepts": [
+            "football rules",
+            "referee"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "mcq",
+          "id": "l2_i5",
+          "prompt": "Which action shows good sportsmanship?",
+          "options": [
+            "Helping an opponent who has fallen",
+            "Shouting insults",
+            "Ignoring the referee",
+            "Deliberately hurting a player"
+          ],
+          "correctIndex": 0,
+          "explanation": "Helping others and treating everyone with respect are examples of good sportsmanship.",
+          "hints": [
+            "Fair play is about respect, even toward opponents.",
+            "Choose the kind and safe action."
+          ],
+          "concepts": [
+            "fair play",
+            "sportsmanship"
+          ],
+          "difficulty": 1
+        }
+      ]
+    }
+  ],
+  "summaryHints": {
+    "concepts": [
+      "dribbling",
+      "passing",
+      "shooting",
+      "teamwork",
+      "football rules",
+      "fair play"
+    ],
+    "nextTopics": [
+      "Football positions",
+      "Attacking and defending",
+      "Fitness and warm-up"
+    ]
+  }
+}
