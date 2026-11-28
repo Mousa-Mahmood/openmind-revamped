@@ -1,0 +1,328 @@
+{
+  "specVersion": 1,
+  "meta": {
+    "gameType": "goal_shootout",
+    "theme": "football",
+    "subject": "Mathematics",
+    "topic": "Shapes Around Us",
+    "language": "en",
+    "grade": 1,
+    "difficulty": "easy",
+    "sessionLength": 3,
+    "numerals": "western"
+  },
+  "student": {
+    "name": "Player",
+    "gender": null,
+    "color": "#58CC02"
+  },
+  "narrative": {
+    "intro": "Welcome to the Shapes Around Us Cup! Look at each everyday object, identify its shape, choose the answer, and shoot past the goalkeeper to score.",
+    "outro": "Great work! You completed Shapes Around Us. Keep looking for circles, squares, triangles, and rectangles all around you!",
+    "perLevel": [
+      "First half: spot basic shapes in familiar objects.",
+      "Second half: use shape clues to identify objects around you."
+    ]
+  },
+  "levels": [
+    {
+      "index": 0,
+      "isIntro": true,
+      "title": "Shape Kick-Off",
+      "teaching": [],
+      "items": []
+    },
+    {
+      "index": 1,
+      "isIntro": false,
+      "title": "First Half — Spot the Shape",
+      "teaching": [
+        {
+          "id": "l1_t1",
+          "text": "A circle is round and has no corners. A square has four equal sides. A triangle has three sides. A rectangle has four sides, with opposite sides equal.",
+          "emphasis": [
+            "circle",
+            "square",
+            "triangle",
+            "rectangle"
+          ]
+        },
+        {
+          "id": "l1_t2",
+          "text": "We can find shapes in everyday things: a round clock face, a square floor tile, a triangular road sign, and a rectangular door.",
+          "emphasis": [
+            "clock face",
+            "floor tile",
+            "road sign",
+            "door"
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "mcq",
+          "id": "l1_i1",
+          "prompt": "A round wall clock has a face with no corners. What 2D shape is its face?",
+          "options": [
+            "Circle",
+            "Square",
+            "Triangle",
+            "Rectangle"
+          ],
+          "correctIndex": 0,
+          "explanation": "A circle is round and has no corners, like the face of this clock.",
+          "hints": [
+            "Look for a shape with no corners.",
+            "It is perfectly round."
+          ],
+          "concepts": [
+            "circle",
+            "everyday objects"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "mcq",
+          "id": "l1_i2",
+          "prompt": "A floor tile has four equal sides and four corners. What shape is it?",
+          "options": [
+            "Triangle",
+            "Square",
+            "Circle",
+            "Rectangle"
+          ],
+          "correctIndex": 1,
+          "explanation": "A square has four equal sides and four corners.",
+          "hints": [
+            "Count four sides.",
+            "All four sides are the same length."
+          ],
+          "concepts": [
+            "square",
+            "everyday objects"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "mcq",
+          "id": "l1_i3",
+          "prompt": "A warning sign has three straight sides and three corners. What shape is it?",
+          "options": [
+            "Rectangle",
+            "Circle",
+            "Triangle",
+            "Square"
+          ],
+          "correctIndex": 2,
+          "explanation": "A triangle has three sides and three corners.",
+          "hints": [
+            "Count the corners: there are three.",
+            "It has three straight sides."
+          ],
+          "concepts": [
+            "triangle",
+            "signs"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "mcq",
+          "id": "l1_i4",
+          "prompt": "A classroom door is usually taller than it is wide. Which 2D shape best describes its front?",
+          "options": [
+            "Circle",
+            "Triangle",
+            "Square",
+            "Rectangle"
+          ],
+          "correctIndex": 3,
+          "explanation": "A rectangle has four corners and opposite sides equal; a door's front is usually rectangular.",
+          "hints": [
+            "It has four corners.",
+            "Two sides are longer than the other two."
+          ],
+          "concepts": [
+            "rectangle",
+            "buildings"
+          ],
+          "difficulty": 1
+        },
+        {
+          "kind": "mcq",
+          "id": "l1_i5",
+          "prompt": "Which object is most likely to have a circular top?",
+          "options": [
+            "A round plate",
+            "A book",
+            "A door",
+            "A ruler"
+          ],
+          "correctIndex": 0,
+          "explanation": "A round plate has a circular outline when viewed from above.",
+          "hints": [
+            "Think of something round that you eat from.",
+            "It has no corners."
+          ],
+          "concepts": [
+            "circle",
+            "objects"
+          ],
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "isIntro": false,
+      "title": "Second Half — Shape Detective",
+      "teaching": [
+        {
+          "id": "l2_t1",
+          "text": "Look carefully at an object's flat outline. A book cover is often a rectangle, a square coaster has four equal sides, and a triangular slice of toast can have three sides.",
+          "emphasis": [
+            "flat outline",
+            "rectangle",
+            "square",
+            "triangle"
+          ]
+        },
+        {
+          "id": "l2_t2",
+          "text": "The size or colour of a shape can change, but its shape stays the same. Count sides and corners to help you decide.",
+          "emphasis": [
+            "size",
+            "colour",
+            "sides",
+            "corners"
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "mcq",
+          "id": "l2_i1",
+          "prompt": "You look at the front cover of a typical book. Which shape is it most likely to be?",
+          "options": [
+            "Circle",
+            "Rectangle",
+            "Triangle",
+            "Oval"
+          ],
+          "correctIndex": 1,
+          "explanation": "A typical book cover has four corners and two pairs of opposite sides, so it is a rectangle.",
+          "hints": [
+            "A book cover has four corners.",
+            "It is usually longer in one direction."
+          ],
+          "concepts": [
+            "rectangle",
+            "books"
+          ],
+          "difficulty": 2
+        },
+        {
+          "kind": "mcq",
+          "id": "l2_i2",
+          "prompt": "A square coaster is turned around. Does it become a different shape?",
+          "options": [
+            "Yes, a triangle",
+            "Yes, a rectangle",
+            "No, it is still a square",
+            "Yes, a circle"
+          ],
+          "correctIndex": 2,
+          "explanation": "Turning a square does not change its shape. It still has four equal sides and four corners.",
+          "hints": [
+            "Turning changes its direction, not its sides.",
+            "It still has four equal sides."
+          ],
+          "concepts": [
+            "square",
+            "spatial reasoning"
+          ],
+          "difficulty": 2
+        },
+        {
+          "kind": "mcq",
+          "id": "l2_i3",
+          "prompt": "Which shape has exactly three corners?",
+          "options": [
+            "Circle",
+            "Rectangle",
+            "Square",
+            "Triangle"
+          ],
+          "correctIndex": 3,
+          "explanation": "A triangle has exactly three corners and three straight sides.",
+          "hints": [
+            "Count the corners.",
+            "The answer has one fewer corner than a square."
+          ],
+          "concepts": [
+            "triangle",
+            "corners"
+          ],
+          "difficulty": 2
+        },
+        {
+          "kind": "mcq",
+          "id": "l2_i4",
+          "prompt": "A window has four corners. Its top and bottom are longer than its sides. What shape is its outline?",
+          "options": [
+            "Rectangle",
+            "Circle",
+            "Triangle",
+            "Square"
+          ],
+          "correctIndex": 0,
+          "explanation": "A rectangle has four corners and opposite sides equal; the top and bottom can be longer than the sides.",
+          "hints": [
+            "It has four corners.",
+            "It has two long sides and two shorter sides."
+          ],
+          "concepts": [
+            "rectangle",
+            "windows"
+          ],
+          "difficulty": 2
+        },
+        {
+          "kind": "mcq",
+          "id": "l2_i5",
+          "prompt": "Which pair of objects is most likely to have a circular outline?",
+          "options": [
+            "A book and a door",
+            "A coin and a round plate",
+            "A ruler and a window",
+            "A roof and a book"
+          ],
+          "correctIndex": 1,
+          "explanation": "A coin and a round plate both have circular outlines when viewed from the front or above.",
+          "hints": [
+            "Choose two objects that are round.",
+            "Neither object has corners around its outline."
+          ],
+          "concepts": [
+            "circle",
+            "shape recognition"
+          ],
+          "difficulty": 2
+        }
+      ]
+    }
+  ],
+  "summaryHints": {
+    "concepts": [
+      "circle",
+      "square",
+      "triangle",
+      "rectangle",
+      "recognizing shapes in everyday objects"
+    ],
+    "nextTopics": [
+      "More 2D shapes",
+      "3D shapes around us",
+      "Sorting objects by shape"
+    ]
+  }
+}
